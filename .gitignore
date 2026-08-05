@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local database
+*.db
+
+# Real client data - do not publish
+app/data/ClientJobDesc.txt
+app/data/Project_Dashboard.csv

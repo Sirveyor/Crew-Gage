@@ -1,0 +1,20 @@
+[project]
+name = "crewgage"
+version = "0.1.0"
+description = "This project keeps track of crew performance"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "sqlalchemy>=2.0",
+    "rich>=13.7",
+    "textual>=8.2.8",
+]
+
+[tool.uv]
+python-preference = "managed"
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "black",
+]
